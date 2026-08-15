@@ -1,4 +1,4 @@
-const API_KEY = "b83daf9d1cab5ac020ed72fad33bae85";
+const API_KEY = "API_KEY";
 
 async function getWeather() {
 
